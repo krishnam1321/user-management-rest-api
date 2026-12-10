@@ -1,0 +1,13 @@
+
+{
+  "name": "my-api",
+  "version": "1.0.0",
+  "description": "User Management REST API using Node.js and Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
